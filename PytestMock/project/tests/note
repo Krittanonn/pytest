@@ -1,0 +1,27 @@
+# มาใช้อันนี้ตอน test coverage
+# tests/test_user_service_mock.py
+# import pytest
+# from user_service import register_user
+
+# def test_register_user_success(mocker):
+#     # patch ให้ตรงกับ module จริง
+#     mock_send = mocker.patch("user_service.send_email", return_value=True)
+
+#     user = register_user("alice@example.com")
+
+#     assert user["email"] == "alice@example.com"
+#     assert user["status"] == "registered"
+
+#     # ใช้ตัวแปร mock_send ที่ประกาศ
+#     mock_send.assert_called_once_with(
+#         "alice@example.com", "Welcome", "Thank you for registering!"
+#     )
+
+# def test_register_invalid_email(mocker):
+#     # patch ให้ตรง module จริง
+#     mock_send = mocker.patch("user_service.send_email")
+
+#     with pytest.raises(ValueError, match="Invalid email"):
+#         register_user("invalid_email")
+
+#     mock_send.assert_not_called()
